@@ -1,4 +1,4 @@
-# MLOps Task: OHLCV Signal Generation
+# OHLCV Signal Generation
 
 This project implements a Python program that processes OHLCV (Open, High, Low, Close, Volume) data, computes rolling means, generates binary trading signals, and outputs structured metrics with detailed logging.
 
